@@ -1,5 +1,7 @@
 # Do machine-sound anomaly detectors transfer? A test across corpora and machine types with MIMII, MIMII DG and ToyADMOS2
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25417061.svg)](https://doi.org/10.5281/zenodo.25417061)
+
 This repository holds the code, the analysis plans, the clip list, the per-run results and the result tables. Author: Jobin Varghese (Villa College).
 
 Anomalous sound detectors for machines are usually trained and tested within one corpus, with normal clips of the test machine available. This study measures how much detection performance is lost when there are no normal clips from the target domain. It compares six detectors:
