@@ -1,0 +1,44 @@
+{
+ "smoke": false,
+ "domains": [
+  "MIMII-fan",
+  "MIMII-pump",
+  "MIMII-slider",
+  "MIMII-valve",
+  "DG-fan",
+  "DG-valve",
+  "DG-slider",
+  "DG-bearing",
+  "DG-gearbox",
+  "TOY-ToyCar",
+  "TOY-ToyTrain"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "ae_steps": 10000,
+ "clf_steps": 3000,
+ "n_train": 300,
+ "zip_md5": {
+  "6_dB_fan.zip": "0890f7d3c2fd8448634e69ff1d66dd47",
+  "6_dB_pump.zip": "a09ba6060c10fc09cd4c8770213b0b9f",
+  "6_dB_slider.zip": "838c2b3441858359c4704ef13a1b27ff",
+  "6_dB_valve.zip": "fe5fb7c337cd701b1d31dc641e621892",
+  "dev_fan.zip": "a1a9b488934a82426bacc933d87aacde",
+  "dev_valve.zip": "1da37b2e82942dfba720984541e2ef60",
+  "dev_slider.zip": "8c3a5466cf53e54872fd94998a67bfac",
+  "dev_bearing.zip": "6381a00f9efc0ced779c8ad847e4ff59",
+  "dev_gearbox.zip": "c165dfef8c404256bd719c6fe1f7036f",
+  "dev_ToyCar.zip": "1ccca43751353e516ee7d6d55457c705",
+  "dev_ToyTrain.zip": "17e5b8cae15ccb630a5c533551bc93b5"
+ }
+}

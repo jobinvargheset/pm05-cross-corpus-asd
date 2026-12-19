@@ -1,0 +1,237 @@
+00:47:14 [0.01h] resumed cache file clips.csv from an attached earlier output
+00:47:14 [0.01h] resumed cache file MANIFEST.csv from an attached earlier output
+00:47:22 [0.01h] resumed cache file logmel.npy from an attached earlier output
+00:47:23 [0.01h] resumed cache file stat.npy from an attached earlier output
+00:47:24 [0.01h] resumed cache file emb_panns.npy from an attached earlier output
+00:47:25 [0.01h] resumed cache file emb_ast.npy from an attached earlier output
+00:47:26 [0.01h] resumed cache file emb_clap.npy from an attached earlier output
+00:48:07 [0.03h] audio ready: 18478 clips in 0.7 min
+00:48:07 [0.03h] clips per domain/split:
+label                            0    1
+domain       split dg_domain           
+DG-bearing   test  source      150  150
+                   target      150  150
+             train source      900    0
+DG-fan       test  source      150  150
+                   target      150  150
+             train source      900    0
+DG-gearbox   test  source      150  150
+                   target      150  150
+             train source      900    0
+DG-slider    test  source      150  150
+                   target      150  150
+             train source      900    0
+DG-valve     test  source      150  150
+                   target      150  150
+             train source      900    0
+MIMII-fan    test  na          400  400
+             train na         1200    0
+MIMII-pump   test  na          400  400
+             train na         1200    0
+MIMII-slider test  na          389  389
+             train na         1200    0
+MIMII-valve  test  na          400  400
+             train na         1200    0
+TOY-ToyCar   test  source      150  150
+                   target      150  150
+             train source      900    0
+TOY-ToyTrain test  source      150  150
+                   target      150  150
+             train source      900    0
+00:48:07 [0.03h] 840 jobs
+00:49:30 [0.05h] resumed 648 finished runs from an attached earlier output
+00:55:18 [0.15h] DONE clf__IN__DG-fan__s7 mean AUC 0.558 in 5.7 min
+00:55:34 [0.15h] DONE clf__IN__DG-valve__s7 mean AUC 0.713 in 5.9 min
+01:00:48 [0.24h] DONE clf__IN__DG-slider__s7 mean AUC 0.752 in 5.5 min
+01:01:24 [0.25h] DONE clf__IN__DG-bearing__s7 mean AUC 0.611 in 5.8 min
+01:06:20 [0.33h] DONE clf__IN__DG-gearbox__s7 mean AUC 0.733 in 5.5 min
+01:07:16 [0.35h] DONE clf__IN__TOY-ToyCar__s7 mean AUC 0.650 in 5.9 min
+01:11:51 [0.42h] DONE clf__IN__TOY-ToyTrain__s7 mean AUC 0.574 in 5.5 min
+01:13:06 [0.44h] DONE clf__CC__MIMII-fan__s7 mean AUC 0.653 in 5.8 min
+01:17:21 [0.51h] DONE clf__CC__MIMII-slider__s7 mean AUC 0.313 in 5.5 min
+01:18:56 [0.54h] DONE clf__CC__MIMII-valve__s7 mean AUC 0.496 in 5.8 min
+01:22:54 [0.61h] DONE clf__CC__DG-fan__s7 mean AUC 0.543 in 5.5 min
+01:24:47 [0.64h] DONE clf__CC__DG-valve__s7 mean AUC 0.744 in 5.9 min
+01:28:26 [0.70h] DONE clf__CC__DG-slider__s7 mean AUC 0.502 in 5.5 min
+01:30:43 [0.74h] DONE clf__LOTO__MIMII-fan__s7 mean AUC 0.543 in 5.9 min
+01:34:02 [0.79h] DONE clf__LOTO__MIMII-pump__s7 mean AUC 0.570 in 5.6 min
+01:36:39 [0.84h] DONE clf__LOTO__MIMII-slider__s7 mean AUC 0.676 in 5.9 min
+01:39:38 [0.88h] DONE clf__LOTO__MIMII-valve__s7 mean AUC 0.466 in 5.6 min
+01:42:36 [0.93h] DONE clf__LOTO__DG-fan__s7 mean AUC 0.492 in 5.9 min
+01:45:14 [0.98h] DONE clf__LOTO__DG-valve__s7 mean AUC 0.460 in 5.6 min
+01:48:32 [1.03h] DONE clf__LOTO__DG-slider__s7 mean AUC 0.525 in 5.9 min
+01:50:53 [1.07h] DONE clf__LOTO__DG-bearing__s7 mean AUC 0.437 in 5.6 min
+01:54:29 [1.13h] DONE clf__LOTO__DG-gearbox__s7 mean AUC 0.469 in 5.9 min
+01:56:30 [1.17h] DONE clf__LOTO__TOY-ToyCar__s7 mean AUC 0.436 in 5.6 min
+01:56:31 [1.17h] DONE knn__IN__MIMII-fan__s8 mean AUC 0.820 in 0.0 min
+01:56:31 [1.17h] DONE knn__IN__MIMII-pump__s8 mean AUC 0.967 in 0.0 min
+01:56:32 [1.17h] DONE knn__IN__MIMII-slider__s8 mean AUC 0.921 in 0.0 min
+01:56:32 [1.17h] DONE knn__IN__MIMII-valve__s8 mean AUC 0.827 in 0.0 min
+01:56:33 [1.17h] DONE knn__IN__DG-fan__s8 mean AUC 0.603 in 0.0 min
+01:56:33 [1.17h] DONE knn__IN__DG-valve__s8 mean AUC 0.527 in 0.0 min
+01:56:34 [1.17h] DONE knn__IN__DG-slider__s8 mean AUC 0.704 in 0.0 min
+01:56:35 [1.17h] DONE knn__IN__DG-bearing__s8 mean AUC 0.556 in 0.0 min
+01:56:35 [1.17h] DONE knn__IN__DG-gearbox__s8 mean AUC 0.605 in 0.0 min
+01:56:36 [1.17h] DONE knn__IN__TOY-ToyCar__s8 mean AUC 0.560 in 0.0 min
+01:56:37 [1.17h] DONE knn__IN__TOY-ToyTrain__s8 mean AUC 0.582 in 0.0 min
+01:56:37 [1.17h] DONE knn__CC__MIMII-fan__s8 mean AUC 0.368 in 0.0 min
+01:56:38 [1.17h] DONE knn__CC__MIMII-slider__s8 mean AUC 0.601 in 0.0 min
+01:56:38 [1.17h] DONE knn__CC__MIMII-valve__s8 mean AUC 0.452 in 0.0 min
+01:56:39 [1.17h] DONE knn__CC__DG-fan__s8 mean AUC 0.555 in 0.0 min
+01:56:40 [1.17h] DONE knn__CC__DG-valve__s8 mean AUC 0.572 in 0.0 min
+01:56:40 [1.17h] DONE knn__CC__DG-slider__s8 mean AUC 0.544 in 0.0 min
+01:56:42 [1.17h] DONE knn__LOTO__MIMII-fan__s8 mean AUC 0.412 in 0.0 min
+01:56:44 [1.17h] DONE knn__LOTO__MIMII-pump__s8 mean AUC 0.411 in 0.0 min
+01:56:46 [1.17h] DONE knn__LOTO__MIMII-slider__s8 mean AUC 0.642 in 0.0 min
+01:56:48 [1.17h] DONE knn__LOTO__MIMII-valve__s8 mean AUC 0.454 in 0.0 min
+01:56:50 [1.17h] DONE knn__LOTO__DG-fan__s8 mean AUC 0.565 in 0.0 min
+01:56:51 [1.17h] DONE knn__LOTO__DG-valve__s8 mean AUC 0.370 in 0.0 min
+01:56:53 [1.17h] DONE knn__LOTO__DG-slider__s8 mean AUC 0.420 in 0.0 min
+01:56:55 [1.17h] DONE knn__LOTO__DG-bearing__s8 mean AUC 0.509 in 0.0 min
+01:56:57 [1.17h] DONE knn__LOTO__DG-gearbox__s8 mean AUC 0.548 in 0.0 min
+01:56:59 [1.17h] DONE knn__LOTO__TOY-ToyCar__s8 mean AUC 0.468 in 0.0 min
+01:57:01 [1.17h] DONE knn__LOTO__TOY-ToyTrain__s8 mean AUC 0.497 in 0.0 min
+01:57:50 [1.19h] DONE ae__IN__MIMII-fan__s8 mean AUC 0.945 in 0.8 min
+01:58:38 [1.20h] DONE ae__IN__MIMII-pump__s8 mean AUC 0.898 in 0.8 min
+01:59:25 [1.21h] DONE ae__IN__MIMII-slider__s8 mean AUC 0.967 in 0.8 min
+02:00:13 [1.23h] DONE ae__IN__MIMII-valve__s8 mean AUC 0.799 in 0.8 min
+02:00:25 [1.23h] DONE clf__LOTO__TOY-ToyTrain__s7 mean AUC 0.476 in 5.9 min
+02:01:03 [1.24h] DONE ae__IN__DG-fan__s8 mean AUC 0.609 in 0.8 min
+02:01:13 [1.24h] DONE ae__IN__DG-valve__s8 mean AUC 0.502 in 0.8 min
+02:01:52 [1.26h] DONE ae__IN__DG-slider__s8 mean AUC 0.610 in 0.8 min
+02:02:02 [1.26h] DONE ae__IN__DG-bearing__s8 mean AUC 0.513 in 0.8 min
+02:02:39 [1.27h] DONE ae__IN__DG-gearbox__s8 mean AUC 0.629 in 0.8 min
+02:02:50 [1.27h] DONE ae__IN__TOY-ToyCar__s8 mean AUC 0.606 in 0.8 min
+02:03:27 [1.28h] DONE ae__IN__TOY-ToyTrain__s8 mean AUC 0.516 in 0.8 min
+02:03:37 [1.28h] DONE ae__CC__MIMII-fan__s8 mean AUC 0.580 in 0.8 min
+02:04:16 [1.30h] DONE ae__CC__MIMII-slider__s8 mean AUC 0.564 in 0.8 min
+02:04:25 [1.30h] DONE ae__CC__MIMII-valve__s8 mean AUC 0.462 in 0.8 min
+02:05:03 [1.31h] DONE ae__CC__DG-fan__s8 mean AUC 0.556 in 0.8 min
+02:05:12 [1.31h] DONE ae__CC__DG-valve__s8 mean AUC 0.488 in 0.8 min
+02:05:50 [1.32h] DONE ae__CC__DG-slider__s8 mean AUC 0.520 in 0.8 min
+02:05:59 [1.32h] DONE ae__LOTO__MIMII-fan__s8 mean AUC 0.483 in 0.8 min
+02:06:37 [1.33h] DONE ae__LOTO__MIMII-pump__s8 mean AUC 0.407 in 0.8 min
+02:06:46 [1.34h] DONE ae__LOTO__MIMII-slider__s8 mean AUC 0.747 in 0.8 min
+02:07:24 [1.35h] DONE ae__LOTO__MIMII-valve__s8 mean AUC 0.419 in 0.8 min
+02:07:33 [1.35h] DONE ae__LOTO__DG-fan__s8 mean AUC 0.611 in 0.8 min
+02:08:12 [1.36h] DONE ae__LOTO__DG-valve__s8 mean AUC 0.439 in 0.8 min
+02:08:21 [1.36h] DONE ae__LOTO__DG-slider__s8 mean AUC 0.471 in 0.8 min
+02:09:00 [1.37h] DONE ae__LOTO__DG-bearing__s8 mean AUC 0.462 in 0.8 min
+02:09:08 [1.38h] DONE ae__LOTO__DG-gearbox__s8 mean AUC 0.534 in 0.8 min
+02:09:49 [1.39h] DONE ae__LOTO__TOY-ToyCar__s8 mean AUC 0.476 in 0.8 min
+02:09:57 [1.39h] DONE ae__LOTO__TOY-ToyTrain__s8 mean AUC 0.446 in 0.8 min
+02:15:22 [1.48h] DONE clf__IN__MIMII-fan__s8 mean AUC 0.973 in 5.5 min
+02:15:50 [1.49h] DONE clf__IN__MIMII-pump__s8 mean AUC 0.961 in 5.9 min
+02:20:55 [1.57h] DONE clf__IN__MIMII-slider__s8 mean AUC 0.990 in 5.5 min
+02:21:39 [1.59h] DONE clf__IN__MIMII-valve__s8 mean AUC 0.992 in 5.8 min
+02:26:26 [1.66h] DONE clf__IN__DG-fan__s8 mean AUC 0.587 in 5.5 min
+02:27:29 [1.68h] DONE clf__IN__DG-valve__s8 mean AUC 0.679 in 5.8 min
+02:31:57 [1.76h] DONE clf__IN__DG-slider__s8 mean AUC 0.744 in 5.5 min
+02:33:20 [1.78h] DONE clf__IN__DG-bearing__s8 mean AUC 0.599 in 5.8 min
+02:37:28 [1.85h] DONE clf__IN__DG-gearbox__s8 mean AUC 0.726 in 5.5 min
+02:39:10 [1.88h] DONE clf__IN__TOY-ToyCar__s8 mean AUC 0.629 in 5.8 min
+02:42:59 [1.94h] DONE clf__IN__TOY-ToyTrain__s8 mean AUC 0.539 in 5.5 min
+02:45:01 [1.97h] DONE clf__CC__MIMII-fan__s8 mean AUC 0.482 in 5.9 min
+02:48:31 [2.03h] DONE clf__CC__MIMII-slider__s8 mean AUC 0.144 in 5.5 min
+02:50:52 [2.07h] DONE clf__CC__MIMII-valve__s8 mean AUC 0.361 in 5.8 min
+02:54:03 [2.13h] DONE clf__CC__DG-fan__s8 mean AUC 0.492 in 5.5 min
+02:56:41 [2.17h] DONE clf__CC__DG-valve__s8 mean AUC 0.624 in 5.8 min
+02:59:35 [2.22h] DONE clf__CC__DG-slider__s8 mean AUC 0.476 in 5.5 min
+03:02:37 [2.27h] DONE clf__LOTO__MIMII-fan__s8 mean AUC 0.309 in 5.9 min
+03:05:12 [2.31h] DONE clf__LOTO__MIMII-pump__s8 mean AUC 0.554 in 5.6 min
+03:08:33 [2.37h] DONE clf__LOTO__MIMII-slider__s8 mean AUC 0.497 in 5.9 min
+03:10:51 [2.41h] DONE clf__LOTO__MIMII-valve__s8 mean AUC 0.606 in 5.7 min
+03:14:30 [2.47h] DONE clf__LOTO__DG-fan__s8 mean AUC 0.532 in 6.0 min
+03:16:31 [2.50h] DONE clf__LOTO__DG-valve__s8 mean AUC 0.484 in 5.7 min
+03:20:26 [2.56h] DONE clf__LOTO__DG-slider__s8 mean AUC 0.499 in 5.9 min
+03:22:10 [2.59h] DONE clf__LOTO__DG-bearing__s8 mean AUC 0.409 in 5.7 min
+03:26:23 [2.66h] DONE clf__LOTO__DG-gearbox__s8 mean AUC 0.562 in 5.9 min
+03:27:48 [2.69h] DONE clf__LOTO__TOY-ToyCar__s8 mean AUC 0.530 in 5.6 min
+03:27:49 [2.69h] DONE knn__IN__MIMII-fan__s9 mean AUC 0.820 in 0.0 min
+03:27:50 [2.69h] DONE knn__IN__MIMII-pump__s9 mean AUC 0.969 in 0.0 min
+03:27:50 [2.69h] DONE knn__IN__MIMII-slider__s9 mean AUC 0.919 in 0.0 min
+03:27:51 [2.69h] DONE knn__IN__MIMII-valve__s9 mean AUC 0.829 in 0.0 min
+03:27:51 [2.69h] DONE knn__IN__DG-fan__s9 mean AUC 0.601 in 0.0 min
+03:27:52 [2.69h] DONE knn__IN__DG-valve__s9 mean AUC 0.529 in 0.0 min
+03:27:53 [2.69h] DONE knn__IN__DG-slider__s9 mean AUC 0.704 in 0.0 min
+03:27:53 [2.69h] DONE knn__IN__DG-bearing__s9 mean AUC 0.555 in 0.0 min
+03:27:54 [2.69h] DONE knn__IN__DG-gearbox__s9 mean AUC 0.602 in 0.0 min
+03:27:54 [2.69h] DONE knn__IN__TOY-ToyCar__s9 mean AUC 0.564 in 0.0 min
+03:27:55 [2.69h] DONE knn__IN__TOY-ToyTrain__s9 mean AUC 0.579 in 0.0 min
+03:27:56 [2.69h] DONE knn__CC__MIMII-fan__s9 mean AUC 0.366 in 0.0 min
+03:27:56 [2.69h] DONE knn__CC__MIMII-slider__s9 mean AUC 0.585 in 0.0 min
+03:27:56 [2.69h] DONE knn__CC__MIMII-valve__s9 mean AUC 0.453 in 0.0 min
+03:27:57 [2.69h] DONE knn__CC__DG-fan__s9 mean AUC 0.555 in 0.0 min
+03:27:58 [2.69h] DONE knn__CC__DG-valve__s9 mean AUC 0.572 in 0.0 min
+03:27:58 [2.69h] DONE knn__CC__DG-slider__s9 mean AUC 0.543 in 0.0 min
+03:28:00 [2.69h] DONE knn__LOTO__MIMII-fan__s9 mean AUC 0.412 in 0.0 min
+03:28:02 [2.69h] DONE knn__LOTO__MIMII-pump__s9 mean AUC 0.426 in 0.0 min
+03:28:04 [2.69h] DONE knn__LOTO__MIMII-slider__s9 mean AUC 0.638 in 0.0 min
+03:28:06 [2.69h] DONE knn__LOTO__MIMII-valve__s9 mean AUC 0.456 in 0.0 min
+03:28:08 [2.69h] DONE knn__LOTO__DG-fan__s9 mean AUC 0.563 in 0.0 min
+03:28:09 [2.69h] DONE knn__LOTO__DG-valve__s9 mean AUC 0.371 in 0.0 min
+03:28:11 [2.69h] DONE knn__LOTO__DG-slider__s9 mean AUC 0.421 in 0.0 min
+03:28:13 [2.69h] DONE knn__LOTO__DG-bearing__s9 mean AUC 0.511 in 0.0 min
+03:28:15 [2.70h] DONE knn__LOTO__DG-gearbox__s9 mean AUC 0.547 in 0.0 min
+03:28:17 [2.70h] DONE knn__LOTO__TOY-ToyCar__s9 mean AUC 0.468 in 0.0 min
+03:28:19 [2.70h] DONE knn__LOTO__TOY-ToyTrain__s9 mean AUC 0.495 in 0.0 min
+03:29:06 [2.71h] DONE ae__IN__MIMII-fan__s9 mean AUC 0.952 in 0.8 min
+03:29:53 [2.72h] DONE ae__IN__MIMII-pump__s9 mean AUC 0.901 in 0.8 min
+03:30:42 [2.74h] DONE ae__IN__MIMII-slider__s9 mean AUC 0.969 in 0.8 min
+03:31:29 [2.75h] DONE ae__IN__MIMII-valve__s9 mean AUC 0.777 in 0.8 min
+03:32:16 [2.76h] DONE ae__IN__DG-fan__s9 mean AUC 0.614 in 0.8 min
+03:32:19 [2.76h] DONE clf__LOTO__TOY-ToyTrain__s8 mean AUC 0.472 in 5.9 min
+03:33:04 [2.78h] DONE ae__IN__DG-valve__s9 mean AUC 0.505 in 0.8 min
+03:33:07 [2.78h] DONE ae__IN__DG-slider__s9 mean AUC 0.618 in 0.8 min
+03:33:53 [2.79h] DONE ae__IN__DG-bearing__s9 mean AUC 0.512 in 0.8 min
+03:33:55 [2.79h] DONE ae__IN__DG-gearbox__s9 mean AUC 0.632 in 0.8 min
+03:34:41 [2.80h] DONE ae__IN__TOY-ToyCar__s9 mean AUC 0.611 in 0.8 min
+03:34:44 [2.80h] DONE ae__IN__TOY-ToyTrain__s9 mean AUC 0.515 in 0.8 min
+03:35:30 [2.82h] DONE ae__CC__MIMII-fan__s9 mean AUC 0.467 in 0.8 min
+03:35:32 [2.82h] DONE ae__CC__MIMII-slider__s9 mean AUC 0.617 in 0.8 min
+03:36:19 [2.83h] DONE ae__CC__MIMII-valve__s9 mean AUC 0.468 in 0.8 min
+03:36:21 [2.83h] DONE ae__CC__DG-fan__s9 mean AUC 0.547 in 0.8 min
+03:37:08 [2.84h] DONE ae__CC__DG-valve__s9 mean AUC 0.493 in 0.8 min
+03:37:09 [2.84h] DONE ae__CC__DG-slider__s9 mean AUC 0.500 in 0.8 min
+03:37:57 [2.86h] DONE ae__LOTO__MIMII-fan__s9 mean AUC 0.490 in 0.8 min
+03:37:58 [2.86h] DONE ae__LOTO__MIMII-pump__s9 mean AUC 0.438 in 0.8 min
+03:38:48 [2.87h] DONE ae__LOTO__MIMII-slider__s9 mean AUC 0.758 in 0.8 min
+03:38:49 [2.87h] DONE ae__LOTO__MIMII-valve__s9 mean AUC 0.424 in 0.8 min
+03:39:36 [2.88h] DONE ae__LOTO__DG-fan__s9 mean AUC 0.597 in 0.8 min
+03:39:37 [2.88h] DONE ae__LOTO__DG-valve__s9 mean AUC 0.437 in 0.8 min
+03:40:24 [2.90h] DONE ae__LOTO__DG-slider__s9 mean AUC 0.486 in 0.8 min
+03:40:24 [2.90h] DONE ae__LOTO__DG-bearing__s9 mean AUC 0.465 in 0.8 min
+03:41:13 [2.91h] DONE ae__LOTO__DG-gearbox__s9 mean AUC 0.541 in 0.8 min
+03:41:13 [2.91h] DONE ae__LOTO__TOY-ToyCar__s9 mean AUC 0.458 in 0.8 min
+03:42:01 [2.92h] DONE ae__LOTO__TOY-ToyTrain__s9 mean AUC 0.479 in 0.8 min
+03:47:05 [3.01h] DONE clf__IN__MIMII-fan__s9 mean AUC 0.974 in 5.9 min
+03:47:28 [3.02h] DONE clf__IN__MIMII-pump__s9 mean AUC 0.973 in 5.5 min
+03:52:55 [3.11h] DONE clf__IN__MIMII-slider__s9 mean AUC 0.981 in 5.8 min
+03:52:59 [3.11h] DONE clf__IN__MIMII-valve__s9 mean AUC 0.997 in 5.5 min
+03:58:29 [3.20h] DONE clf__IN__DG-valve__s9 mean AUC 0.708 in 5.5 min
+03:58:45 [3.20h] DONE clf__IN__DG-fan__s9 mean AUC 0.551 in 5.8 min
+04:04:00 [3.29h] DONE clf__IN__DG-slider__s9 mean AUC 0.776 in 5.5 min
+04:04:37 [3.30h] DONE clf__IN__DG-bearing__s9 mean AUC 0.587 in 5.9 min
+04:09:33 [3.38h] DONE clf__IN__DG-gearbox__s9 mean AUC 0.687 in 5.5 min
+04:10:27 [3.40h] DONE clf__IN__TOY-ToyCar__s9 mean AUC 0.640 in 5.8 min
+04:15:05 [3.48h] DONE clf__IN__TOY-ToyTrain__s9 mean AUC 0.557 in 5.5 min
+04:16:17 [3.50h] DONE clf__CC__MIMII-fan__s9 mean AUC 0.585 in 5.8 min
+04:20:37 [3.57h] DONE clf__CC__MIMII-slider__s9 mean AUC 0.279 in 5.5 min
+04:22:07 [3.59h] DONE clf__CC__MIMII-valve__s9 mean AUC 0.608 in 5.8 min
+04:26:08 [3.66h] DONE clf__CC__DG-fan__s9 mean AUC 0.439 in 5.5 min
+04:27:55 [3.69h] DONE clf__CC__DG-valve__s9 mean AUC 0.693 in 5.8 min
+04:31:40 [3.75h] DONE clf__CC__DG-slider__s9 mean AUC 0.503 in 5.5 min
+04:33:51 [3.79h] DONE clf__LOTO__MIMII-fan__s9 mean AUC 0.432 in 5.9 min
+04:37:17 [3.85h] DONE clf__LOTO__MIMII-pump__s9 mean AUC 0.560 in 5.6 min
+04:39:46 [3.89h] DONE clf__LOTO__MIMII-slider__s9 mean AUC 0.341 in 5.9 min
+04:42:53 [3.94h] DONE clf__LOTO__MIMII-valve__s9 mean AUC 0.406 in 5.6 min
+04:45:42 [3.99h] DONE clf__LOTO__DG-fan__s9 mean AUC 0.503 in 5.9 min
+04:48:27 [4.03h] DONE clf__LOTO__DG-valve__s9 mean AUC 0.412 in 5.6 min
+04:51:35 [4.08h] DONE clf__LOTO__DG-slider__s9 mean AUC 0.493 in 5.9 min
+04:54:04 [4.13h] DONE clf__LOTO__DG-bearing__s9 mean AUC 0.496 in 5.6 min
+04:57:31 [4.18h] DONE clf__LOTO__DG-gearbox__s9 mean AUC 0.528 in 5.9 min
+04:59:42 [4.22h] DONE clf__LOTO__TOY-ToyCar__s9 mean AUC 0.508 in 5.6 min
+04:59:42 [4.22h] worker 0: nothing left to claim
+05:03:26 [4.28h] DONE clf__LOTO__TOY-ToyTrain__s9 mean AUC 0.510 in 5.9 min
+05:03:26 [4.28h] worker 1: nothing left to claim
+05:14:06 [4.46h] analysis written to SUMMARY.md

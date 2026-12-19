@@ -1,0 +1,25 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Do machine-sound anomaly detectors transfer? A test across corpora and machine types with MIMII, MIMII DG and ToyADMOS2",
+  "description": "Code, pre-specified analysis plan, plan of a post hoc control, log of deviations, clip list, per-run results and result tables of a study of how much anomalous sound detection loses without normal clips from the target domain. Six detectors (a dense autoencoder, a classifier with outlier exposure, nearest-neighbour scoring on frozen PANNs, AST and CLAP embeddings, and a band-statistics reference) were trained in-corpus, cross-corpus (MIMII and MIMII DG, same machine type) and with the machine type left out, on 37 machine sections and ten seeds; a post hoc control trained on other machine units within MIMII. No audio is included; the notebook reads the recordings from Zenodo and checks every clip against the zip's CRC32.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "anomalous sound detection",
+    "machine condition monitoring",
+    "cross-corpus evaluation",
+    "domain shift",
+    "pre-trained audio embeddings",
+    "maximum mean discrepancy",
+    "MIMII",
+    "MIMII DG"
+  ],
+  "language": "eng"
+}

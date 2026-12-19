@@ -1,0 +1,7 @@
+ae      C2 P_higher mean 0.8944  sd 0.0007  min 0.8931 max 0.8956
+clf     C2 P_higher mean 0.9265  sd 0.0005  min 0.9256 max 0.9274
+stat    C2 P_higher mean 0.1052  sd 0.0007  min 0.1036 max 0.1063
+panns   C2 P_higher mean 0.9500  sd 0.0003  min 0.9495 max 0.9506
+ast     C2 P_higher mean 0.9986  sd 0.0001  min 0.9985 max 0.9988
+clap    C2 P_higher mean 0.9998  sd 0.0000  min 0.9997 max 0.9999
+statln  C2 P_higher mean 0.6480  sd 0.0007  min 0.6470 max 0.6498

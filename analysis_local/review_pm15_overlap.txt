@@ -1,0 +1,16 @@
+<StringArray>
+['all', 'source', 'target']
+Length: 3, dtype: str <StringArray>
+['k1', 'k5']
+Length: 2, dtype: str
+ae 21 PM-05 mean 0.649 PM-15 mean 0.643 Spearman 0.96 mean |diff| 0.022
+clap 21 PM-05 mean 0.653 PM-15 mean 0.666 Spearman 0.98 mean |diff| 0.022
+panns 21 PM-05 mean 0.653 PM-15 mean 0.653 Spearman 0.96 mean |diff| 0.02
+stat 21 PM-05 mean 0.625 PM-15 mean 0.596 Spearman 0.81 mean |diff| 0.041
+det         ae   clap  panns   stat
+dom                                
+bearing  0.853  0.496  0.393  0.781
+fan      0.339  0.148  0.150  0.473
+gearbox  0.074  0.011  0.384  0.171
+slider   0.000  0.001  0.006  0.021
+valve   -0.028  0.006 -0.020 -0.029

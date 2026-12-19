@@ -1,0 +1,48 @@
+('OpenAlex', '"anomalous sound detection" AND ("cross-dataset" OR "cross-corpus" OR "cross-domain" OR "another dataset" OR "unseen machine" OR "zero-shot")', 37, 37)
+('OpenAlex', '("anomalous sound" OR "machine sound" OR "acoustic anomaly") AND MIMII AND (transfer OR generalization OR generalisation OR "unseen machine")', 26, 26)
+('OpenAlex', '"MIMII DG" AND (MIMII OR ToyADMOS) AND (transfer OR "domain shift")', 10, 10)
+('arXiv', 'abs:"anomalous sound detection"', 86, 86)
+('arXiv', 'abs:MIMII', 16, 16)
+('arXiv', 'abs:"machine sound" AND abs:anomaly', 17, 17)
+unique 148 screened in 41
+2026 | DZAAD@: Diffusion-Based Zero-Shot Audio Anomaly Detection for Industrial Machine Monitoring DZAAD: Diffusion-Based Zero- | https://doi.org/10.1145/3847445.3847479 | cross-machine; generalization to unseen; generalize to unseen; without target; z
+2024 | Unsupervised and Supervised Learning Techniques for the Detection of Anomalous Sounds for Machine Condition Monitoring | https://doi.org/10.26263/amitos-2366 | generalize to new; unseen machine
+2025 | A Machine Anomalous Sound Detection Method Based on Deep Residual Generative Adversarial Network | https://doi.org/10.1109/iccea65460.2025.11102437 | cross domain; cross-domain
+2026 | A Domain-Robust Anomalous Sound Detection Network based on Memory-guided Multi-level Feature Fusion | https://doi.org/10.1109/ecis69634.2026.11604383 | cross domain; cross-domain
+2021 | Anomalous Sound Detection Using Attentive Neural Processes | https://doi.org/10.1109/waspaa52581.2021.9632762 | unseen machine; zero-shot
+2026 | Unified Multi-Domain Framework With Outlier Exposure and Adversarial Learning for First-Shot Unsupervised Anomalous Soun | https://doi.org/10.1109/iscait69154.2026.11477418 | generalization to unseen
+2025 | Description and Discussion on DCASE 2025 Challenge Task 2: First-shot Unsupervised Anomalous Sound Detection for Machine | http://arxiv.org/abs/2506.10097v2 | unseen machine
+2026 | First-Shot Unsupervised Anomalous Sound Detection With Metadata-Assisted Audio Generation | https://doi.org/10.1109/taslpro.2026.3751924 | unseen machine
+2026 | Training-Free Model Selection and Domain-Aware Score Calibration for First-Shot Anomalous Sound Detection | https://doi.org/10.48550/arxiv.2607.04526 | unseen machine
+2026 | False Sense of Safety in Selective Signal Classification: Auditing Bound Tightness and Exchangeability for Risk Control | https://doi.org/10.48550/arxiv.2606.15153 | unseen machine
+2026 | DCASE 2026 Challenge Task 2 Evaluation Dataset | https://doi.org/10.5281/zenodo.20437237 | unseen machine
+2026 | DCASE 2026 Challenge Task 2 Additional Training Dataset | https://doi.org/10.5281/zenodo.20151555 | unseen machine
+2026 | DCASE 2026 Challenge Task 2 Development Dataset | https://doi.org/10.5281/zenodo.19336328 | unseen machine
+2026 | Lightweight CPU-Bound Convolutional Neural Networks for Acoustic Anomaly Detection of Industrial Machinery Under Severe  | https://doi.org/10.3390/s26237410 | unseen machine
+2023 | AI in Predictive Maintenance | https://doi.org/10.5281/zenodo.19614733 | cross-machine
+2025 | MIMII-Agent: Leveraging LLMs with Function Calling for Relative Evaluation of Anomalous Sound Detection | http://arxiv.org/abs/2507.20666v1 | cross machine
+2021 | ToyADMOS2: Another dataset of miniature-machine operating sounds for anomalous sound detection under domain shift condit | https://doi.org/10.48550/arxiv.2106.02369 | another data
+2021 | ToyADMOS2 dataset: Another dataset of miniature-machine operating sounds for anomalous sound detection under domain shif | https://doi.org/10.5281/zenodo.4580269 | another data
+2021 | Ground Truth for DCASE 2021 Challenge Task 2 Evaluation Dataset | https://doi.org/10.5281/zenodo.5257673 | another data
+2021 | DCASE 2021 Challenge Task 2 Additional Training Dataset | https://doi.org/10.5281/zenodo.4660991 | another data
+2021 | DCASE 2021 Challenge Task 2 Evaluation Dataset | https://doi.org/10.5281/zenodo.4884785 | another data
+2021 | DCASE 2021 Challenge Task 2 Development Dataset | https://doi.org/10.5281/zenodo.4562015 | another data
+2022 | DCASE 2022 Challenge Task 2 Additional Training Dataset | https://doi.org/10.5281/zenodo.6462968 | another data
+2022 | DCASE 2022 Challenge Task 2 Evaluation Dataset | https://doi.org/10.5281/zenodo.6586455 | another data
+2022 | DCASE 2022 Challenge Task 2 Development Dataset | https://doi.org/10.5281/zenodo.6355121 | another data
+2023 | DCASE 2023 Challenge Task 2 Evaluation Dataset | https://doi.org/10.5281/zenodo.7860846 | another data
+2023 | DCASE 2023 Challenge Task 2 Development Dataset | https://doi.org/10.5281/zenodo.7687463 | another data
+2023 | DCASE 2023 Challenge Task 2 Additional Training Dataset | https://doi.org/10.5281/zenodo.7830344 | another data
+2024 | Multi-branch Network with Cross-Domain Feature Fusion for Anomalous Sound Detection | https://doi.org/10.1007/978-981-97-0601-3_18 | cross-domain
+2024 | A heuristic improvement of anomalous sound detection by compound scaling in deep learning | https://doi.org/10.1201/9781003491309-13 | cross domain
+2025 | Anomalous Sound Detection based on Dual-dimension Data Mixing and Progressive Parameter Fine-tuning | https://doi.org/10.1109/icspcc66825.2025.11194664 | cross-domain
+2026 | Pseudolabel-Guided Disentangled Representation Learning for Cross-Domain Anomalous Sound Detection | https://doi.org/10.1109/tii.2026.3697510 | cross-domain
+2026 | UD-ASD: A Unified Diffusion Model for Anomalous Sound Detection | https://doi.org/10.21437/interspeech.2026-482 | cross-domain
+2026 | Anomalous Sound Detection Method Based on Multi-Stage Self-Supervised Learning and Crossdomain Feature Alignment | https://doi.org/10.1109/ccai69603.2026.11642001 | cross-domain
+2026 | Can We Predict kNN-Based Anomalous Sound Detection Performance from Embedding-Space Geometry? | https://doi.org/10.48550/arxiv.2609.26460 | cross-domain
+2026 | LDIAAD: A Lightweight Domain-Invariant Acoustic Anomaly Detector for Industrial Machine Condition Monitoring Under Opera | https://openalex.org/W7220459255 | cross-domain
+2026 | Multi-task U-Net with class-conditional Mahalanobis scoring for drone acoustic anomaly detection | https://doi.org/10.1016/j.rineng.2026.112210 | cross-domain
+2026 | Code, configuration files, and compact result summaries for label-free first-shot anomalous sound detection under domain | https://doi.org/10.5281/zenodo.20206233 | cross-data
+2026 | ECHOv2: A Frequency-Structured Pre-trained Acoustic Representation Model with Cross-Band Modeling for Machine Anomalous  | http://arxiv.org/abs/2607.10596v2 | transferab
+2023 | Zero-Shot Anomalous Sound Detection in Domestic Environments Using Large-Scale Pretrained Audio Pattern Recognition Mode | https://doi.org/10.1109/icassp49357.2023.10095736 | zero-shot
+2026 | Do Time-Series Foundation Models Pay Off for Industrial Monitoring? A Cost-Aware Empirical Study | https://doi.org/10.48550/arxiv.2608.22968 | zero-shot

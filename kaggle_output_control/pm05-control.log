@@ -1,0 +1,120 @@
+[{"stream_name":"stderr","time":7.709783305,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.709821319,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.709826813,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.709830956,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.301415311,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.301448607,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.301452054,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.301454451,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.812933444,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":14.167230474,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":14.370026375,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":14.674171985,"data":"  Building wheel for baycomp (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":15.940146098,"data":"Writing /kaggle/working/pm05_asd.py\n"}
+,{"stream_name":"stdout","time":15.956931118,"data":"Writing /kaggle/working/pm05_control.py\n"}
+,{"stream_name":"stdout","time":21.970843557,"data":"GPUs: 2\n"}
+,{"stream_name":"stdout","time":177.16366861,"data":"01:04:50 [0.04h] 18478 clips; 712 jobs: {('ae', 'CC'): 1, ('ae', 'UNIT'): 160, ('clf', 'CC'): 1, ('clf', 'CC-noaux'): 30, ('clf', 'UNIT'): 80, ('knn', 'CC'): 60, ('knn', 'IN'): 110, ('knn', 'LOTO'): 110, ('knn', 'UNIT'): 160}; resumed 0\n"}
+,{"stream_name":"stdout","time":177.163700645,"data":" \n"}
+,{"stream_name":"stdout","time":515.371084264,"data":"01:10:26 [0.14h] reproduction check: 15760 kNN results, largest AUC difference 1.11e-16\n"}
+,{"stream_name":"stdout","time":515.371126646,"data":" \n"}
+,{"stream_name":"stdout","time":815.398087404,"data":"01:15 444 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":1115.403390787,"data":"01:20 455 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":1415.410067378,"data":"01:25 468 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":1715.416155366,"data":"01:30 480 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":2015.421433082,"data":"01:35 492 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":2315.426611383,"data":"01:40 504 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":2615.435303043,"data":"01:45 516 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":2915.441181078,"data":"01:50 528 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":3215.44723481,"data":"01:55 540 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":3515.456181765,"data":"02:00 552 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":3815.46236518,"data":"02:05 564 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":4115.469442325,"data":"02:10 576 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":4415.476810501,"data":"02:15 588 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":4715.484384851,"data":"02:20 602 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":5015.492109615,"data":"02:25 602 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":5315.499824787,"data":"02:30 604 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":5615.512631973,"data":"02:35 606 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":5915.514945969,"data":"02:40 608 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":6215.52400444,"data":"02:45 610 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":6515.531212593,"data":"02:50 612 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":6815.538667285,"data":"02:55 614 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":7115.546194461,"data":"03:00 615 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":7415.555189213,"data":"03:05 617 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":7715.561641857,"data":"03:10 619 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":8015.569629061,"data":"03:15 621 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":8315.577486913,"data":"03:20 622 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":8615.585192805,"data":"03:25 624 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":8915.593298566,"data":"03:30 626 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":9215.601113352,"data":"03:35 627 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":9515.60911672,"data":"03:40 629 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":9815.617657172,"data":"03:45 631 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":10115.626186462,"data":"03:50 633 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":10415.633401795,"data":"03:55 635 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":10715.641832366,"data":"04:00 637 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":11015.649108636,"data":"04:05 639 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":11315.657299127,"data":"04:10 640 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":11615.665562552,"data":"04:15 641 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":11915.6737569,"data":"04:20 643 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":12215.680834696,"data":"04:25 645 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":12515.68720919,"data":"04:30 647 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":12815.696188942,"data":"04:35 649 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":13115.705168023,"data":"04:40 651 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":13415.71448641,"data":"04:45 652 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":13715.721917215,"data":"04:50 654 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":14015.730260442,"data":"04:55 656 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":14315.739463736,"data":"05:00 658 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":14615.747510611,"data":"05:05 659 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":14915.756327761,"data":"05:10 661 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":15215.764673452,"data":"05:15 663 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":15515.774331421,"data":"05:20 664 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":15815.778777786,"data":"05:25 666 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":16115.79088949,"data":"05:30 668 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":16415.799829894,"data":"05:35 670 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":16715.807517337,"data":"05:40 672 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":17015.817564656,"data":"05:45 674 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":17315.825559956,"data":"05:50 676 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":17615.833983411,"data":"05:55 676 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":17915.842644277,"data":"06:00 678 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":18215.850916199,"data":"06:05 680 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":18515.860114757,"data":"06:10 682 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":18815.868589903,"data":"06:15 684 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":19115.876640478,"data":"06:20 686 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":19415.885218499,"data":"06:25 688 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":19715.893982704,"data":"06:30 689 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":20015.905672899,"data":"06:35 691 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":20315.914843293,"data":"06:40 693 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":20615.924438913,"data":"06:45 694 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":20915.932782159,"data":"06:50 696 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":21215.943261767,"data":"06:55 698 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":21515.950345107,"data":"07:00 700 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":21815.960948729,"data":"07:05 701 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":22115.969590579,"data":"07:10 703 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":22415.977350452,"data":"07:15 705 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":22715.985630426,"data":"07:20 707 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":23015.994761138,"data":"07:25 709 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":23315.998123545,"data":"07:30 711 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":23616.00899542,"data":"07:35 712 of 712 jobs done\n"}
+,{"stream_name":"stdout","time":23616.00998112,"data":"07:13:32 [6.19h] DONE clf__CC-noaux__DG-valve__s3 AUC 0.682 in 5.6 min\n"}
+,{"stream_name":"stdout","time":23616.010002477,"data":"07:17:55 [6.26h] DONE clf__CC-noaux__DG-slider__s3 AUC 0.447 in 5.9 min\n"}
+,{"stream_name":"stdout","time":23616.010008407,"data":"07:19:07 [6.28h] DONE clf__CC-noaux__MIMII-fan__s4 AUC 0.544 in 5.6 min\n"}
+,{"stream_name":"stdout","time":23616.010013007,"data":"07:23:45 [6.36h] DONE clf__CC-noaux__MIMII-slider__s4 AUC 0.324 in 5.8 min\n"}
+,{"stream_name":"stdout","time":23616.01001745,"data":"07:24:41 [6.37h] DONE clf__CC-noaux__MIMII-valve__s4 AUC 0.533 in 5.6 min\n"}
+,{"stream_name":"stdout","time":23616.010021733,"data":"07:29:37 [6.46h] DONE clf__CC-noaux__DG-fan__s4 AUC 0.550 in 5.9 min\n"}
+,{"stream_name":"stdout","time":23616.010026082,"data":"07:30:16 [6.47h] DONE clf__CC-noaux__DG-valve__s4 AUC 0.710 in 5.6 min\n"}
+,{"stream_name":"stdout","time":23616.010030541,"data":"07:30:16 [6.47h] worker 0: nothing left to claim\n"}
+,{"stream_name":"stdout","time":23616.01003487,"data":"07:35:26 [6.55h] DONE clf__CC-noaux__DG-slider__s4 AUC 0.526 in 5.8 min\n"}
+,{"stream_name":"stdout","time":23616.010039222,"data":"07:35:26 [6.55h] worker 1: nothing left to claim\n"}
+,{"stream_name":"stdout","time":23616.010043639,"data":"\n"}
+,{"stream_name":"stdout","time":23616.010047738,"data":"FAILED: none\n"}
+,{"stream_name":"stdout","time":23653.314582669,"data":"07:36:07 [6.56h] analysis written to CONTROL_SUMMARY.md\n"}
+,{"stream_name":"stdout","time":23653.470232976,"data":"07:36:07 [6.56h] analysis written to CONTROL_SUMMARY.md\n"}
+,{"stream_name":"stdout","time":23653.636060878,"data":"results_pm05_control.zip 0.8 MB\n"}
+,{"stream_name":"stderr","time":23656.600821493,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":23656.60085297,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":23656.760322669,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":23656.760382001,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":23657.544751238,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":23657.630960152,"data":"[NbConvertApp] Writing 112285 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23660.126928524,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23660.921515962,"data":"[NbConvertApp] Writing 796301 bytes to __results__.html\n"}
+]

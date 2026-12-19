@@ -1,0 +1,18 @@
+{
+  "id": "jobinvarghese1/pm05-asd",
+  "title": "PM05 ASD",
+  "code_file": "pm05-asd.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "jobinvarghese1/pm05-asd-data-prep-cpu"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}

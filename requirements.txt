@@ -1,0 +1,11 @@
+# Runs of record: Kaggle GPU notebook image (December 2026). Versions were not pinned in the run.
+numpy
+scipy
+pandas
+scikit-learn
+torch
+transformers
+baycomp
+requests
+matplotlib
+nbformat  # only for kaggle/make_notebook.py and kaggle/make_control_notebook.py

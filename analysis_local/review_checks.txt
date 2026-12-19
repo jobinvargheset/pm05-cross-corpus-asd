@@ -1,0 +1,80 @@
+null SE of one AUC with 100+100 clips 0.0409 95% band 0.5 +/- 0.08
+expected mean |AUC-.5| under chance 0.033
+IN ae n 37 above 26 inside 11 below 0 mean|d| 0.218 range 0.48 1.0
+IN ast n 37 above 31 inside 6 below 0 mean|d| 0.235 range 0.48 1.0
+IN clap n 37 above 25 inside 12 below 0 mean|d| 0.229 range 0.48 1.0
+IN clf n 37 above 32 inside 5 below 0 mean|d| 0.287 range 0.48 1.0
+IN panns n 37 above 25 inside 12 below 0 mean|d| 0.201 range 0.48 1.0
+IN stat n 37 above 23 inside 14 below 0 mean|d| 0.22 range 0.45 0.99
+CC ae n 21 above 3 inside 16 below 2 mean|d| 0.076 range 0.28 0.86
+CC ast n 21 above 7 inside 9 below 5 mean|d| 0.124 range 0.15 0.81
+CC clap n 21 above 7 inside 10 below 4 mean|d| 0.14 range 0.05 0.76
+CC clf n 21 above 6 inside 8 below 7 mean|d| 0.155 range 0.02 0.84
+CC panns n 21 above 6 inside 9 below 6 mean|d| 0.128 range 0.15 0.92
+CC stat n 21 above 6 inside 9 below 6 mean|d| 0.116 range 0.26 0.78
+LOTO ae n 37 above 11 inside 19 below 7 mean|d| 0.121 range 0.08 0.97
+LOTO ast n 37 above 7 inside 19 below 11 mean|d| 0.131 range 0.17 0.95
+LOTO clap n 37 above 10 inside 16 below 11 mean|d| 0.133 range 0.11 0.81
+LOTO clf n 37 above 3 inside 31 below 3 mean|d| 0.044 range 0.39 0.71
+LOTO panns n 37 above 7 inside 19 below 11 mean|d| 0.127 range 0.08 0.99
+LOTO stat n 37 above 5 inside 20 below 12 mean|d| 0.106 range 0.04 0.75
+CC all cells: above 0.278 inside 0.484 below 0.238 126
+CC between-detector Spearman of transfer AUC, mean off-diagonal 0.17
+method    ae   ast  clap   clf  panns  stat
+method                                     
+ae      1.00  0.43  0.39 -0.04   0.34  0.02
+ast     0.43  1.00  0.69 -0.07   0.66 -0.03
+clap    0.39  0.69  1.00  0.12   0.76 -0.06
+clf    -0.04 -0.07  0.12  1.00  -0.28 -0.53
+panns   0.34  0.66  0.76 -0.28   1.00  0.19
+stat    0.02 -0.03 -0.06 -0.53   0.19  1.00
+CC MIMII above 0.25 below 0.35 mean|d| 0.152
+CC DG above 0.31 below 0.09 mean|d| 0.085
+LOTO all cells: above 0.194 inside 0.559 below 0.248 222
+LOTO between-detector Spearman of transfer AUC, mean off-diagonal 0.31
+method    ae   ast  clap   clf  panns  stat
+method                                     
+ae      1.00  0.34  0.35  0.26   0.19  0.35
+ast     0.34  1.00  0.83  0.16   0.54  0.32
+clap    0.35  0.83  1.00  0.23   0.52  0.20
+clf     0.26  0.16  0.23  1.00   0.12 -0.13
+panns   0.19  0.54  0.52  0.12   1.00  0.35
+stat    0.35  0.32  0.20 -0.13   0.35  1.00
+LOTO MIMII above 0.3 below 0.32 mean|d| 0.165
+LOTO DG above 0.14 below 0.23 mean|d| 0.083
+                         mean   min   max
+target       section                     
+MIMII-fan    id_06       0.36  0.15  0.77
+MIMII-valve  id_00       0.36  0.05  0.78
+MIMII-fan    id_04       0.37  0.30  0.45
+MIMII-slider id_04       0.40  0.06  0.53
+DG-valve     section_02  0.59  0.32  0.84
+             section_00  0.60  0.42  0.74
+MIMII-slider id_02       0.63  0.41  0.81
+             id_00       0.69  0.02  0.92
+                         mean   min   max
+target       section                     
+MIMII-fan    id_06       0.33  0.23  0.51
+DG-valve     section_02  0.34  0.25  0.43
+MIMII-pump   id_02       0.34  0.08  0.68
+MIMII-valve  id_00       0.34  0.11  0.52
+DG-fan       section_00  0.64  0.53  0.72
+DG-gearbox   section_02  0.65  0.56  0.74
+MIMII-slider id_06       0.69  0.54  0.86
+             id_00       0.76  0.24  0.99
+CC var IN 0.0284 var transfer 0.0276 corr IN-transfer -0.07
+LOTO var IN 0.0318 var transfer 0.0243 corr IN-transfer 0.0
+             median    max
+cond method               
+CC   ae       0.030  0.144
+     ast      0.005  0.016
+     clap     0.005  0.027
+     clf      0.097  0.285
+     panns    0.004  0.009
+     stat     0.006  0.060
+LOTO ae       0.013  0.061
+     ast      0.004  0.021
+     clap     0.005  0.041
+     clf      0.070  0.274
+     panns    0.003  0.106
+     stat     0.005  0.039

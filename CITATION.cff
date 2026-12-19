@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Do machine-sound anomaly detectors transfer? A test across corpora and machine types with MIMII, MIMII DG and ToyADMOS2"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/pm05-cross-corpus-asd"
+keywords:
+  - "anomalous sound detection"
+  - "machine condition monitoring"
+  - "cross-corpus evaluation"
+  - "domain shift"
+  - "pre-trained audio embeddings"
+  - "maximum mean discrepancy"
+  - "MIMII"
+  - "MIMII DG"

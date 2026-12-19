@@ -1,0 +1,4 @@
+__pycache__/
+manuscript/figures/*
+!manuscript/figures/.gitkeep
+*.bak*

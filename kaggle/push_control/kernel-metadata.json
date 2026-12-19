@@ -1,0 +1,18 @@
+{
+  "id": "jobinvarghese1/pm05-control",
+  "title": "PM05 control",
+  "code_file": "pm05-control.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "jobinvarghese1/pm05-asd-s2"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}

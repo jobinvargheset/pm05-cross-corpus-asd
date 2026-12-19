@@ -1,0 +1,11 @@
+cond,method,n,mean_drop,ci_lo,ci_hi,P_IN_better,P_rope,P_transfer_better,credible_drop
+CC,CLF-OE,21,0.363,0.241,0.49,1.0,0.0,0.0,True
+CC,STAT-kNN,21,0.216,0.125,0.314,1.0,0.0,0.0,True
+CC,PANNs-kNN,21,0.205,0.118,0.294,1.0,0.0,0.0,True
+CC,AST-kNN,21,0.226,0.135,0.323,1.0,0.0,0.0,True
+CC,CLAP-kNN,21,0.263,0.145,0.396,1.0,0.0,0.0,True
+LOTO,CLF-OE,37,0.278,0.214,0.342,1.0,0.0,0.0,True
+LOTO,STAT-kNN,37,0.237,0.156,0.325,1.0,0.0,0.0,True
+LOTO,PANNs-kNN,37,0.188,0.119,0.263,1.0,0.0,0.0,True
+LOTO,AST-kNN,37,0.227,0.155,0.302,1.0,0.0,0.0,True
+LOTO,CLAP-kNN,37,0.233,0.156,0.328,1.0,0.0,0.0,True

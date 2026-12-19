@@ -1,0 +1,186 @@
+/kaggle/working/pm05_asd.py:632: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  _CACHE[key] = torch.as_tensor(np.asarray(get_logmel()), device=dev)
+/kaggle/working/pm05_asd.py:722: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  return rows, float(loss), len(classes)
+01:17:12 [0.25h] DONE clf__CC__MIMII-fan__s0 AUC 0.469 in 6.7 min
+01:18:02 [0.26h] DONE ae__UNIT__MIMII-pump-id_06__s0 AUC 0.603 in 0.8 min
+01:18:52 [0.28h] DONE ae__UNIT__MIMII-slider-id_02__s0 AUC 0.766 in 0.8 min
+01:19:43 [0.29h] DONE ae__UNIT__MIMII-slider-id_06__s0 AUC 0.646 in 0.8 min
+01:20:31 [0.30h] DONE ae__UNIT__MIMII-valve-id_02__s0 AUC 0.607 in 0.8 min
+01:21:21 [0.32h] DONE ae__UNIT__MIMII-valve-id_06__s0 AUC 0.454 in 0.8 min
+01:22:10 [0.33h] DONE ae__UNIT__MIMII-fan-id_02__s1 AUC 0.479 in 0.8 min
+01:22:59 [0.35h] DONE ae__UNIT__MIMII-fan-id_06__s1 AUC 0.283 in 0.8 min
+01:23:47 [0.36h] DONE ae__UNIT__MIMII-pump-id_02__s1 AUC 0.843 in 0.8 min
+01:24:37 [0.37h] DONE ae__UNIT__MIMII-pump-id_06__s1 AUC 0.600 in 0.8 min
+01:25:25 [0.39h] DONE ae__UNIT__MIMII-slider-id_02__s1 AUC 0.765 in 0.8 min
+01:26:13 [0.40h] DONE ae__UNIT__MIMII-slider-id_06__s1 AUC 0.773 in 0.8 min
+01:27:02 [0.41h] DONE ae__UNIT__MIMII-valve-id_02__s1 AUC 0.589 in 0.8 min
+01:27:50 [0.43h] DONE ae__UNIT__MIMII-valve-id_06__s1 AUC 0.454 in 0.8 min
+01:28:39 [0.44h] DONE ae__UNIT__MIMII-fan-id_02__s2 AUC 0.592 in 0.8 min
+01:29:28 [0.45h] DONE ae__UNIT__MIMII-fan-id_06__s2 AUC 0.258 in 0.8 min
+01:30:17 [0.47h] DONE ae__UNIT__MIMII-pump-id_02__s2 AUC 0.805 in 0.8 min
+01:31:06 [0.48h] DONE ae__UNIT__MIMII-pump-id_06__s2 AUC 0.644 in 0.8 min
+01:31:57 [0.49h] DONE ae__UNIT__MIMII-slider-id_02__s2 AUC 0.752 in 0.8 min
+01:32:46 [0.51h] DONE ae__UNIT__MIMII-slider-id_06__s2 AUC 0.700 in 0.8 min
+01:33:35 [0.52h] DONE ae__UNIT__MIMII-valve-id_02__s2 AUC 0.587 in 0.8 min
+01:34:25 [0.54h] DONE ae__UNIT__MIMII-valve-id_06__s2 AUC 0.445 in 0.8 min
+01:35:14 [0.55h] DONE ae__UNIT__MIMII-fan-id_02__s3 AUC 0.463 in 0.8 min
+01:36:03 [0.56h] DONE ae__UNIT__MIMII-fan-id_06__s3 AUC 0.286 in 0.8 min
+01:36:51 [0.58h] DONE ae__UNIT__MIMII-pump-id_02__s3 AUC 0.845 in 0.8 min
+01:37:40 [0.59h] DONE ae__UNIT__MIMII-pump-id_06__s3 AUC 0.675 in 0.8 min
+01:38:29 [0.60h] DONE ae__UNIT__MIMII-slider-id_02__s3 AUC 0.752 in 0.8 min
+01:39:17 [0.62h] DONE ae__UNIT__MIMII-slider-id_06__s3 AUC 0.733 in 0.8 min
+01:40:07 [0.63h] DONE ae__UNIT__MIMII-valve-id_02__s3 AUC 0.596 in 0.8 min
+01:40:56 [0.64h] DONE ae__UNIT__MIMII-valve-id_06__s3 AUC 0.412 in 0.8 min
+01:41:45 [0.66h] DONE ae__UNIT__MIMII-fan-id_02__s4 AUC 0.299 in 0.8 min
+01:42:35 [0.67h] DONE ae__UNIT__MIMII-fan-id_06__s4 AUC 0.277 in 0.8 min
+01:43:24 [0.69h] DONE ae__UNIT__MIMII-pump-id_02__s4 AUC 0.828 in 0.8 min
+01:44:15 [0.70h] DONE ae__UNIT__MIMII-pump-id_06__s4 AUC 0.637 in 0.8 min
+01:45:05 [0.71h] DONE ae__UNIT__MIMII-slider-id_02__s4 AUC 0.772 in 0.8 min
+01:45:54 [0.73h] DONE ae__UNIT__MIMII-slider-id_06__s4 AUC 0.663 in 0.8 min
+01:46:42 [0.74h] DONE ae__UNIT__MIMII-valve-id_02__s4 AUC 0.581 in 0.8 min
+01:47:32 [0.75h] DONE ae__UNIT__MIMII-valve-id_06__s4 AUC 0.439 in 0.8 min
+01:48:21 [0.77h] DONE ae__UNIT__MIMII-fan-id_02__s5 AUC 0.494 in 0.8 min
+01:49:11 [0.78h] DONE ae__UNIT__MIMII-fan-id_06__s5 AUC 0.275 in 0.8 min
+01:50:00 [0.80h] DONE ae__UNIT__MIMII-pump-id_02__s5 AUC 0.827 in 0.8 min
+01:50:50 [0.81h] DONE ae__UNIT__MIMII-pump-id_06__s5 AUC 0.636 in 0.8 min
+01:51:39 [0.82h] DONE ae__UNIT__MIMII-slider-id_02__s5 AUC 0.764 in 0.8 min
+01:52:28 [0.84h] DONE ae__UNIT__MIMII-slider-id_06__s5 AUC 0.667 in 0.8 min
+01:53:16 [0.85h] DONE ae__UNIT__MIMII-valve-id_02__s5 AUC 0.601 in 0.8 min
+01:54:06 [0.86h] DONE ae__UNIT__MIMII-valve-id_06__s5 AUC 0.444 in 0.8 min
+01:54:55 [0.88h] DONE ae__UNIT__MIMII-fan-id_02__s6 AUC 0.399 in 0.8 min
+01:55:45 [0.89h] DONE ae__UNIT__MIMII-fan-id_06__s6 AUC 0.240 in 0.8 min
+01:56:35 [0.91h] DONE ae__UNIT__MIMII-pump-id_02__s6 AUC 0.839 in 0.8 min
+01:57:24 [0.92h] DONE ae__UNIT__MIMII-pump-id_06__s6 AUC 0.707 in 0.8 min
+01:58:14 [0.93h] DONE ae__UNIT__MIMII-slider-id_02__s6 AUC 0.755 in 0.8 min
+01:59:03 [0.95h] DONE ae__UNIT__MIMII-slider-id_06__s6 AUC 0.797 in 0.8 min
+01:59:53 [0.96h] DONE ae__UNIT__MIMII-valve-id_02__s6 AUC 0.587 in 0.8 min
+02:00:44 [0.97h] DONE ae__UNIT__MIMII-valve-id_06__s6 AUC 0.458 in 0.8 min
+02:01:33 [0.99h] DONE ae__UNIT__MIMII-fan-id_02__s7 AUC 0.415 in 0.8 min
+02:02:23 [1.00h] DONE ae__UNIT__MIMII-fan-id_06__s7 AUC 0.228 in 0.8 min
+02:03:12 [1.02h] DONE ae__UNIT__MIMII-pump-id_02__s7 AUC 0.812 in 0.8 min
+02:04:02 [1.03h] DONE ae__UNIT__MIMII-pump-id_06__s7 AUC 0.467 in 0.8 min
+02:04:52 [1.04h] DONE ae__UNIT__MIMII-slider-id_02__s7 AUC 0.762 in 0.8 min
+02:05:41 [1.06h] DONE ae__UNIT__MIMII-slider-id_06__s7 AUC 0.698 in 0.8 min
+02:06:32 [1.07h] DONE ae__UNIT__MIMII-valve-id_02__s7 AUC 0.594 in 0.8 min
+02:07:22 [1.09h] DONE ae__UNIT__MIMII-valve-id_06__s7 AUC 0.439 in 0.8 min
+02:08:11 [1.10h] DONE ae__UNIT__MIMII-fan-id_02__s8 AUC 0.454 in 0.8 min
+02:09:00 [1.11h] DONE ae__UNIT__MIMII-fan-id_06__s8 AUC 0.273 in 0.8 min
+02:09:50 [1.13h] DONE ae__UNIT__MIMII-pump-id_02__s8 AUC 0.844 in 0.8 min
+02:10:41 [1.14h] DONE ae__UNIT__MIMII-pump-id_06__s8 AUC 0.614 in 0.8 min
+02:11:29 [1.15h] DONE ae__UNIT__MIMII-slider-id_02__s8 AUC 0.769 in 0.8 min
+02:12:19 [1.17h] DONE ae__UNIT__MIMII-slider-id_06__s8 AUC 0.632 in 0.8 min
+02:13:07 [1.18h] DONE ae__UNIT__MIMII-valve-id_02__s8 AUC 0.592 in 0.8 min
+02:13:56 [1.19h] DONE ae__UNIT__MIMII-valve-id_06__s8 AUC 0.450 in 0.8 min
+02:14:45 [1.21h] DONE ae__UNIT__MIMII-fan-id_02__s9 AUC 0.441 in 0.8 min
+02:15:33 [1.22h] DONE ae__UNIT__MIMII-fan-id_06__s9 AUC 0.280 in 0.8 min
+02:16:23 [1.24h] DONE ae__UNIT__MIMII-pump-id_02__s9 AUC 0.842 in 0.8 min
+02:17:11 [1.25h] DONE ae__UNIT__MIMII-pump-id_06__s9 AUC 0.628 in 0.8 min
+02:18:01 [1.26h] DONE ae__UNIT__MIMII-slider-id_02__s9 AUC 0.759 in 0.8 min
+02:18:49 [1.28h] DONE ae__UNIT__MIMII-slider-id_06__s9 AUC 0.758 in 0.8 min
+02:19:37 [1.29h] DONE ae__UNIT__MIMII-valve-id_02__s9 AUC 0.584 in 0.8 min
+02:20:27 [1.30h] DONE ae__UNIT__MIMII-valve-id_06__s9 AUC 0.425 in 0.8 min
+02:25:58 [1.40h] DONE clf__UNIT__MIMII-fan-id_02__s0 AUC 0.784 in 5.5 min
+02:31:29 [1.49h] DONE clf__UNIT__MIMII-fan-id_04__s0 AUC 0.508 in 5.5 min
+02:36:59 [1.58h] DONE clf__UNIT__MIMII-pump-id_00__s0 AUC 0.870 in 5.5 min
+02:42:29 [1.67h] DONE clf__UNIT__MIMII-pump-id_04__s0 AUC 0.744 in 5.5 min
+02:47:59 [1.76h] DONE clf__UNIT__MIMII-slider-id_00__s0 AUC 0.976 in 5.5 min
+02:53:28 [1.85h] DONE clf__UNIT__MIMII-slider-id_04__s0 AUC 0.432 in 5.5 min
+02:58:58 [1.95h] DONE clf__UNIT__MIMII-valve-id_00__s0 AUC 0.988 in 5.5 min
+03:04:28 [2.04h] DONE clf__UNIT__MIMII-valve-id_04__s0 AUC 0.127 in 5.5 min
+03:09:57 [2.13h] DONE clf__UNIT__MIMII-fan-id_00__s1 AUC 0.638 in 5.5 min
+03:15:27 [2.22h] DONE clf__UNIT__MIMII-fan-id_04__s1 AUC 0.629 in 5.5 min
+03:20:56 [2.31h] DONE clf__UNIT__MIMII-pump-id_00__s1 AUC 0.872 in 5.5 min
+03:26:26 [2.40h] DONE clf__UNIT__MIMII-pump-id_04__s1 AUC 0.600 in 5.5 min
+03:31:54 [2.49h] DONE clf__UNIT__MIMII-slider-id_00__s1 AUC 0.496 in 5.5 min
+03:37:23 [2.59h] DONE clf__UNIT__MIMII-slider-id_04__s1 AUC 0.223 in 5.5 min
+03:42:53 [2.68h] DONE clf__UNIT__MIMII-valve-id_00__s1 AUC 1.000 in 5.5 min
+03:48:22 [2.77h] DONE clf__UNIT__MIMII-valve-id_04__s1 AUC 0.370 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+03:53:52 [2.86h] DONE clf__UNIT__MIMII-fan-id_00__s2 AUC 0.669 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+03:59:21 [2.95h] DONE clf__UNIT__MIMII-fan-id_04__s2 AUC 0.404 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:04:52 [3.04h] DONE clf__UNIT__MIMII-fan-id_06__s2 AUC 0.394 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:10:21 [3.13h] DONE clf__UNIT__MIMII-pump-id_02__s2 AUC 0.891 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:15:52 [3.23h] DONE clf__UNIT__MIMII-pump-id_06__s2 AUC 0.609 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:21:22 [3.32h] DONE clf__UNIT__MIMII-slider-id_02__s2 AUC 0.676 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:26:52 [3.41h] DONE clf__UNIT__MIMII-slider-id_06__s2 AUC 0.372 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:32:23 [3.50h] DONE clf__UNIT__MIMII-valve-id_02__s2 AUC 0.104 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:37:54 [3.59h] DONE clf__UNIT__MIMII-valve-id_06__s2 AUC 0.774 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:43:25 [3.69h] DONE clf__UNIT__MIMII-fan-id_02__s3 AUC 0.891 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:48:58 [3.78h] DONE clf__UNIT__MIMII-fan-id_06__s3 AUC 0.912 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+04:54:32 [3.87h] DONE clf__UNIT__MIMII-pump-id_02__s3 AUC 0.807 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+05:00:06 [3.96h] DONE clf__UNIT__MIMII-pump-id_06__s3 AUC 0.669 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+05:05:40 [4.06h] DONE clf__UNIT__MIMII-slider-id_02__s3 AUC 0.890 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+05:11:13 [4.15h] DONE clf__UNIT__MIMII-slider-id_06__s3 AUC 0.350 in 5.6 min
+05:16:47 [4.24h] DONE clf__UNIT__MIMII-valve-id_02__s3 AUC 0.328 in 5.6 min
+05:22:21 [4.33h] DONE clf__UNIT__MIMII-valve-id_06__s3 AUC 0.456 in 5.6 min
+05:27:53 [4.43h] DONE clf__UNIT__MIMII-fan-id_02__s4 AUC 0.604 in 5.5 min
+05:33:27 [4.52h] DONE clf__UNIT__MIMII-fan-id_06__s4 AUC 0.807 in 5.6 min
+05:39:00 [4.61h] DONE clf__UNIT__MIMII-pump-id_02__s4 AUC 0.840 in 5.6 min
+05:44:35 [4.71h] DONE clf__UNIT__MIMII-pump-id_06__s4 AUC 0.665 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+05:50:08 [4.80h] DONE clf__UNIT__MIMII-slider-id_02__s4 AUC 0.767 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+05:55:41 [4.89h] DONE clf__UNIT__MIMII-slider-id_04__s4 AUC 0.077 in 5.5 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+06:01:14 [4.98h] DONE clf__UNIT__MIMII-valve-id_00__s4 AUC 1.000 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+06:06:47 [5.08h] DONE clf__UNIT__MIMII-valve-id_04__s4 AUC 0.013 in 5.6 min
+06:12:20 [5.17h] DONE clf__CC-noaux__MIMII-fan__s0 AUC 0.472 in 5.5 min
+06:17:54 [5.26h] DONE clf__CC-noaux__MIMII-valve__s0 AUC 0.574 in 5.6 min
+06:23:28 [5.35h] DONE clf__CC-noaux__DG-valve__s0 AUC 0.674 in 5.6 min
+06:29:01 [5.45h] DONE clf__CC-noaux__MIMII-fan__s1 AUC 0.501 in 5.6 min
+06:34:34 [5.54h] DONE clf__CC-noaux__MIMII-valve__s1 AUC 0.386 in 5.5 min
+06:40:08 [5.63h] DONE clf__CC-noaux__DG-valve__s1 AUC 0.677 in 5.6 min
+06:45:42 [5.72h] DONE clf__CC-noaux__MIMII-fan__s2 AUC 0.696 in 5.6 min
+06:51:16 [5.82h] DONE clf__CC-noaux__MIMII-valve__s2 AUC 0.678 in 5.6 min
+06:56:51 [5.91h] DONE clf__CC-noaux__DG-valve__s2 AUC 0.683 in 5.6 min
+07:02:25 [6.00h] DONE clf__CC-noaux__MIMII-fan__s3 AUC 0.458 in 5.6 min
+07:07:59 [6.10h] DONE clf__CC-noaux__MIMII-valve__s3 AUC 0.554 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+07:13:32 [6.19h] DONE clf__CC-noaux__DG-valve__s3 AUC 0.682 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+07:19:07 [6.28h] DONE clf__CC-noaux__MIMII-fan__s4 AUC 0.544 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+07:24:41 [6.37h] DONE clf__CC-noaux__MIMII-valve__s4 AUC 0.533 in 5.6 min
+/kaggle/working/pm05_asd.py:709: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+07:30:16 [6.47h] DONE clf__CC-noaux__DG-valve__s4 AUC 0.710 in 5.6 min
+07:30:16 [6.47h] worker 0: nothing left to claim

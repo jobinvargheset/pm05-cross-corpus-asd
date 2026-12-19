@@ -1,0 +1,225 @@
+[{"stream_name":"stderr","time":7.640059993,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.640100108,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.640105542,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.640109474,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.228907555,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.228937962,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.228943502,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.228947733,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.740704271,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":14.146457336,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":14.347865175,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":14.752903809,"data":"  Building wheel for baycomp (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":16.10131438,"data":"Writing /kaggle/working/pm05_asd.py\n"}
+,{"stream_name":"stdout","time":22.27304235,"data":"GPUs: 2\n"}
+,{"stream_name":"stdout","time":63.330018339,"data":"00:47:14 [0.01h] resumed cache file clips.csv from an attached earlier output\n"}
+,{"stream_name":"stdout","time":63.535834107,"data":"00:47:14 [0.01h] resumed cache file clips.csv from an attached earlier output\n"}
+,{"stream_name":"stdout","time":63.724757496,"data":"00:47:14 [0.01h] resumed cache file MANIFEST.csv from an attached earlier output\n"}
+,{"stream_name":"stdout","time":63.927204369,"data":"00:47:14 [0.01h] resumed cache file MANIFEST.csv from an attached earlier output\n"}
+,{"stream_name":"stdout","time":71.683643777,"data":"00:47:22 [0.01h] resumed cache file logmel.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":71.886007338,"data":"00:47:22 [0.01h] resumed cache file logmel.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":72.394629105,"data":"00:47:23 [0.01h] resumed cache file stat.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":72.596902243,"data":"00:47:23 [0.01h] resumed cache file stat.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":74.062609559,"data":"00:47:24 [0.01h] resumed cache file emb_panns.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":74.264984677,"data":"00:47:24 [0.01h] resumed cache file emb_panns.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":75.018131797,"data":"00:47:25 [0.01h] resumed cache file emb_ast.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":75.220496152,"data":"00:47:25 [0.01h] resumed cache file emb_ast.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":75.930891057,"data":"00:47:26 [0.01h] resumed cache file emb_clap.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":76.133460737,"data":"00:47:26 [0.01h] resumed cache file emb_clap.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":116.28860172,"data":"00:48:07 [0.03h] audio ready: 18478 clips in 0.7 min\n"}
+,{"stream_name":"stdout","time":116.348644704,"data":"00:48:07 [0.03h] clips per domain/split:\n"}
+,{"stream_name":"stdout","time":116.348678936,"data":"label                            0    1\n"}
+,{"stream_name":"stdout","time":116.348683829,"data":"domain       split dg_domain           \n"}
+,{"stream_name":"stdout","time":116.348687222,"data":"DG-bearing   test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.348690601,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.348698371,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.348711091,"data":"DG-fan       test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.348714874,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.348718272,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.348721724,"data":"DG-gearbox   test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.348725591,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.348729426,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.348732677,"data":"DG-slider    test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.348735899,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.348739174,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.348742534,"data":"DG-valve     test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.348745901,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.348749139,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.348752274,"data":"MIMII-fan    test  na          400  400\n"}
+,{"stream_name":"stdout","time":116.348755454,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":116.348758657,"data":"MIMII-pump   test  na          400  400\n"}
+,{"stream_name":"stdout","time":116.34876184,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":116.348765111,"data":"MIMII-slider test  na          389  389\n"}
+,{"stream_name":"stdout","time":116.348768332,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":116.348771566,"data":"MIMII-valve  test  na          400  400\n"}
+,{"stream_name":"stdout","time":116.348779274,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":116.348781774,"data":"TOY-ToyCar   test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.348783919,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.348786079,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.348788214,"data":"TOY-ToyTrain test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.34879043,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.348793491,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.392011459,"data":"00:48:07 [0.03h] 840 jobs\n"}
+,{"stream_name":"stdout","time":116.513880812,"data":"00:48:07 [0.03h] audio ready: 18478 clips in 0.7 min\n"}
+,{"stream_name":"stdout","time":116.513902232,"data":"00:48:07 [0.03h] clips per domain/split:\n"}
+,{"stream_name":"stdout","time":116.51390638,"data":"label                            0    1\n"}
+,{"stream_name":"stdout","time":116.51391024,"data":"domain       split dg_domain           \n"}
+,{"stream_name":"stdout","time":116.513923046,"data":"DG-bearing   test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.513926634,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.513929797,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.513932763,"data":"DG-fan       test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.513935755,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.513938978,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.513942028,"data":"DG-gearbox   test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.513945152,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.513948267,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.513952248,"data":"DG-slider    test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.513955725,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.51395913,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.513962587,"data":"DG-valve     test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.513966121,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.513969516,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.513972567,"data":"MIMII-fan    test  na          400  400\n"}
+,{"stream_name":"stdout","time":116.513975788,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":116.513978847,"data":"MIMII-pump   test  na          400  400\n"}
+,{"stream_name":"stdout","time":116.513982198,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":116.513985085,"data":"MIMII-slider test  na          389  389\n"}
+,{"stream_name":"stdout","time":116.513988204,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":116.51399152,"data":"MIMII-valve  test  na          400  400\n"}
+,{"stream_name":"stdout","time":116.513995041,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":116.513998794,"data":"TOY-ToyCar   test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.514002282,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.514005822,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.514009585,"data":"TOY-ToyTrain test  source      150  150\n"}
+,{"stream_name":"stdout","time":116.514013502,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":116.514016677,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":116.51401998,"data":"00:48:07 [0.03h] 840 jobs\n"}
+,{"stream_name":"stdout","time":199.150442338,"data":"00:49:30 [0.05h] resumed 648 finished runs from an attached earlier output\n"}
+,{"stream_name":"stdout","time":199.354488535,"data":"00:49:30 [0.05h] resumed 648 finished runs from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.822576054,"data":"00:47:14 [0.01h] resumed cache file clips.csv from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.822611119,"data":"00:47:14 [0.01h] resumed cache file MANIFEST.csv from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.822617408,"data":"00:47:22 [0.01h] resumed cache file logmel.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.822622075,"data":"00:47:23 [0.01h] resumed cache file stat.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.822637773,"data":"00:47:24 [0.01h] resumed cache file emb_panns.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.82264179,"data":"00:47:25 [0.01h] resumed cache file emb_ast.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.822645262,"data":"00:47:26 [0.01h] resumed cache file emb_clap.npy from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.822648669,"data":"00:48:07 [0.03h] audio ready: 18478 clips in 0.7 min\n"}
+,{"stream_name":"stdout","time":201.822652032,"data":"00:48:07 [0.03h] clips per domain/split:\n"}
+,{"stream_name":"stdout","time":201.822655294,"data":"label                            0    1\n"}
+,{"stream_name":"stdout","time":201.822658488,"data":"domain       split dg_domain           \n"}
+,{"stream_name":"stdout","time":201.82266166,"data":"DG-bearing   test  source      150  150\n"}
+,{"stream_name":"stdout","time":201.822664925,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":201.822668091,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":201.822671372,"data":"DG-fan       test  source      150  150\n"}
+,{"stream_name":"stdout","time":201.822674545,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":201.822677834,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":201.822680984,"data":"DG-gearbox   test  source      150  150\n"}
+,{"stream_name":"stdout","time":201.822685764,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":201.822688984,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":201.822692287,"data":"DG-slider    test  source      150  150\n"}
+,{"stream_name":"stdout","time":201.822697077,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":201.822700277,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":201.822704184,"data":"DG-valve     test  source      150  150\n"}
+,{"stream_name":"stdout","time":201.822707814,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":201.82271148,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":201.822715293,"data":"MIMII-fan    test  na          400  400\n"}
+,{"stream_name":"stdout","time":201.822719012,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":201.822722408,"data":"MIMII-pump   test  na          400  400\n"}
+,{"stream_name":"stdout","time":201.822726156,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":201.822729807,"data":"MIMII-slider test  na          389  389\n"}
+,{"stream_name":"stdout","time":201.822733025,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":201.822736285,"data":"MIMII-valve  test  na          400  400\n"}
+,{"stream_name":"stdout","time":201.822739441,"data":"             train na         1200    0\n"}
+,{"stream_name":"stdout","time":201.822742705,"data":"TOY-ToyCar   test  source      150  150\n"}
+,{"stream_name":"stdout","time":201.822745894,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":201.82274955,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":201.822753235,"data":"TOY-ToyTrain test  source      150  150\n"}
+,{"stream_name":"stdout","time":201.822756911,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":201.822760945,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":201.822769055,"data":"00:48:07 [0.03h] 840 jobs\n"}
+,{"stream_name":"stdout","time":201.822773129,"data":"00:49:30 [0.05h] resumed 648 finished runs from an attached earlier output\n"}
+,{"stream_name":"stdout","time":201.82277715,"data":"\n"}
+,{"stream_name":"stdout","time":206.201760067,"data":"TOY-ToyCar   test  source      150  150\n"}
+,{"stream_name":"stdout","time":206.201796093,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":206.201800706,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":206.201803856,"data":"TOY-ToyTrain test  source      150  150\n"}
+,{"stream_name":"stdout","time":206.201807052,"data":"                   target      150  150\n"}
+,{"stream_name":"stdout","time":206.201810072,"data":"             train source      900    0\n"}
+,{"stream_name":"stdout","time":206.2018132,"data":"00:48:07 [0.03h] 840 jobs\n"}
+,{"stream_name":"stdout","time":206.201816672,"data":"00:49:30 [0.05h] resumed 648 finished runs from an attached earlier output\n"}
+,{"stream_name":"stdout","time":206.201819934,"data":"\n"}
+,{"stream_name":"stdout","time":506.232090953,"data":"00:54 648/840 runs done\n"}
+,{"stream_name":"stdout","time":806.239833376,"data":"00:59 650/840 runs done\n"}
+,{"stream_name":"stdout","time":1106.248388884,"data":"01:04 652/840 runs done\n"}
+,{"stream_name":"stdout","time":1406.256987118,"data":"01:09 654/840 runs done\n"}
+,{"stream_name":"stdout","time":1706.265475338,"data":"01:14 656/840 runs done\n"}
+,{"stream_name":"stdout","time":2006.272751545,"data":"01:19 658/840 runs done\n"}
+,{"stream_name":"stdout","time":2306.281011517,"data":"01:24 659/840 runs done\n"}
+,{"stream_name":"stdout","time":2606.288765404,"data":"01:29 661/840 runs done\n"}
+,{"stream_name":"stdout","time":2906.29704483,"data":"01:34 663/840 runs done\n"}
+,{"stream_name":"stdout","time":3206.305488629,"data":"01:39 664/840 runs done\n"}
+,{"stream_name":"stdout","time":3506.313932328,"data":"01:44 666/840 runs done\n"}
+,{"stream_name":"stdout","time":3806.32254027,"data":"01:49 668/840 runs done\n"}
+,{"stream_name":"stdout","time":4106.330102448,"data":"01:54 670/840 runs done\n"}
+,{"stream_name":"stdout","time":4406.338870328,"data":"01:59 702/840 runs done\n"}
+,{"stream_name":"stdout","time":4706.351224748,"data":"02:04 714/840 runs done\n"}
+,{"stream_name":"stdout","time":5006.353521189,"data":"02:09 726/840 runs done\n"}
+,{"stream_name":"stdout","time":5306.363915042,"data":"02:14 728/840 runs done\n"}
+,{"stream_name":"stdout","time":5606.373263242,"data":"02:19 730/840 runs done\n"}
+,{"stream_name":"stdout","time":5906.382485697,"data":"02:24 732/840 runs done\n"}
+,{"stream_name":"stdout","time":6206.392088381,"data":"02:29 734/840 runs done\n"}
+,{"stream_name":"stdout","time":6506.401407731,"data":"02:34 736/840 runs done\n"}
+,{"stream_name":"stdout","time":6806.413393231,"data":"02:39 738/840 runs done\n"}
+,{"stream_name":"stdout","time":7106.418430246,"data":"02:44 739/840 runs done\n"}
+,{"stream_name":"stdout","time":7406.427457886,"data":"02:49 741/840 runs done\n"}
+,{"stream_name":"stdout","time":7706.436423813,"data":"02:54 743/840 runs done\n"}
+,{"stream_name":"stdout","time":8006.445787837,"data":"02:59 745/840 runs done\n"}
+,{"stream_name":"stdout","time":8306.454462504,"data":"03:04 746/840 runs done\n"}
+,{"stream_name":"stdout","time":8606.46487644,"data":"03:09 748/840 runs done\n"}
+,{"stream_name":"stdout","time":8906.474469066,"data":"03:14 750/840 runs done\n"}
+,{"stream_name":"stdout","time":9206.481270443,"data":"03:19 751/840 runs done\n"}
+,{"stream_name":"stdout","time":9506.492400888,"data":"03:24 753/840 runs done\n"}
+,{"stream_name":"stdout","time":9806.500470685,"data":"03:29 784/840 runs done\n"}
+,{"stream_name":"stdout","time":10106.509980765,"data":"03:34 793/840 runs done\n"}
+,{"stream_name":"stdout","time":10406.517950472,"data":"03:39 806/840 runs done\n"}
+,{"stream_name":"stdout","time":10706.528779982,"data":"03:44 812/840 runs done\n"}
+,{"stream_name":"stdout","time":11006.538588016,"data":"03:49 814/840 runs done\n"}
+,{"stream_name":"stdout","time":11306.549177759,"data":"03:54 816/840 runs done\n"}
+,{"stream_name":"stdout","time":11606.55499946,"data":"03:59 818/840 runs done\n"}
+,{"stream_name":"stdout","time":11906.567767164,"data":"04:04 820/840 runs done\n"}
+,{"stream_name":"stdout","time":12206.578273398,"data":"04:09 821/840 runs done\n"}
+,{"stream_name":"stdout","time":12506.587453508,"data":"04:14 822/840 runs done\n"}
+,{"stream_name":"stdout","time":12806.59732739,"data":"04:19 824/840 runs done\n"}
+,{"stream_name":"stdout","time":13106.606878128,"data":"04:24 826/840 runs done\n"}
+,{"stream_name":"stdout","time":13406.620420929,"data":"04:29 828/840 runs done\n"}
+,{"stream_name":"stdout","time":13706.630464645,"data":"04:34 830/840 runs done\n"}
+,{"stream_name":"stdout","time":14006.640105396,"data":"04:39 831/840 runs done\n"}
+,{"stream_name":"stdout","time":14306.649696319,"data":"04:44 833/840 runs done\n"}
+,{"stream_name":"stdout","time":14606.659634494,"data":"04:49 835/840 runs done\n"}
+,{"stream_name":"stdout","time":14906.66992883,"data":"04:54 837/840 runs done\n"}
+,{"stream_name":"stdout","time":15206.67983527,"data":"04:59 838/840 runs done\n"}
+,{"stream_name":"stdout","time":15506.686803261,"data":"05:04 840/840 runs done\n"}
+,{"stream_name":"stdout","time":15506.687741421,"data":"04:42:53 [3.94h] DONE clf__LOTO__MIMII-valve__s9 mean AUC 0.406 in 5.6 min\n"}
+,{"stream_name":"stdout","time":15506.687760347,"data":"04:45:42 [3.99h] DONE clf__LOTO__DG-fan__s9 mean AUC 0.503 in 5.9 min\n"}
+,{"stream_name":"stdout","time":15506.687765455,"data":"04:48:27 [4.03h] DONE clf__LOTO__DG-valve__s9 mean AUC 0.412 in 5.6 min\n"}
+,{"stream_name":"stdout","time":15506.687769834,"data":"04:51:35 [4.08h] DONE clf__LOTO__DG-slider__s9 mean AUC 0.493 in 5.9 min\n"}
+,{"stream_name":"stdout","time":15506.687782342,"data":"04:54:04 [4.13h] DONE clf__LOTO__DG-bearing__s9 mean AUC 0.496 in 5.6 min\n"}
+,{"stream_name":"stdout","time":15506.68778705,"data":"04:57:31 [4.18h] DONE clf__LOTO__DG-gearbox__s9 mean AUC 0.528 in 5.9 min\n"}
+,{"stream_name":"stdout","time":15506.687791606,"data":"04:59:42 [4.22h] DONE clf__LOTO__TOY-ToyCar__s9 mean AUC 0.508 in 5.6 min\n"}
+,{"stream_name":"stdout","time":15506.687795852,"data":"04:59:42 [4.22h] worker 0: nothing left to claim\n"}
+,{"stream_name":"stdout","time":15506.687800122,"data":"05:03:26 [4.28h] DONE clf__LOTO__TOY-ToyTrain__s9 mean AUC 0.510 in 5.9 min\n"}
+,{"stream_name":"stdout","time":15506.687804589,"data":"05:03:26 [4.28h] worker 1: nothing left to claim\n"}
+,{"stream_name":"stdout","time":15506.687808801,"data":"\n"}
+,{"stream_name":"stdout","time":15506.687812908,"data":"FAILED jobs: none\n"}
+,{"stream_name":"stdout","time":16075.355037847,"data":"05:14:06 [4.46h] analysis written to SUMMARY.md\n"}
+,{"stream_name":"stdout","time":16075.564501989,"data":"05:14:06 [4.46h] analysis written to SUMMARY.md\n"}
+,{"stream_name":"stdout","time":16075.851513117,"data":"Download results_pm05.zip from the Output tab 1.5 MB\n"}
+,{"stream_name":"stderr","time":16078.928374587,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":16078.928413931,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":16079.092110668,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":16079.092132515,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":16079.874563004,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":16079.961973361,"data":"[NbConvertApp] Writing 120717 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":16082.461260233,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":16083.199731707,"data":"[NbConvertApp] Writing 723928 bytes to __results__.html\n"}
+]
